@@ -1,0 +1,98 @@
+VI:
+virus/virus2 one vi 0 1
+0.08
+virus/virus3 one vi 0 1
+67.67
+phil/phil3 one vi 0 1
+2.89
+phil/phil4 one vi 0 1
+36.94
+csnfail/csnfail3 one vi 0 1
+0.04
+csnfail/csnfail4 one vi 0 1
+0.09
+csnfail/csnfail5 one vi 0 1
+0.32
+sensors/sensors3 one vi 0 1
+119.54
+sensors/sensors4 one vi 0 1
+timeout: sending signal TERM to command ‘./execsingle.sh’
+
+PI:
+virus/virus2 one pi 0 1
+0.19
+virus/virus3 one pi 0 1
+timeout: sending signal TERM to command ‘./execsingle.sh’
+rm: cannot remove 'certificates': No such file or directory
+phil/phil3 one pi 0 1
+14.08
+phil/phil4 one pi 0 1
+timeout: sending signal TERM to command ‘./execsingle.sh’
+rm: cannot remove 'certificates': No such file or directory
+csnfail/csnfail3 one pi 0 1
+0.07
+csnfail/csnfail4 one pi 0 1
+0.20
+csnfail/csnfail5 one pi 0 1
+0.95
+sensors/sensors3 one pi 0 1
+18.07
+sensors/sensors4 one pi 0 1
+timeout: sending signal TERM to command ‘./execsingle.sh’
+
+
+PI+check:
+virus/virus2 one pi 0 1
+0.19
+phil/phil3 one pi 0 1
+13.91
+csnfail/csnfail3 one pi 0 1
+0.06
+csnfail/csnfail4 one pi 0 1
+0.19
+csnfail/csnfail5 one pi 0 1
+0.87
+sensors/sensors3 one pi 0 1
+18.19
+
+
+PI+check+verify:
+virus/virus2 one pi 1 1
+0.23
+phil/phil3 one pi 1 1
+14.26
+csnfail/csnfail3 one pi 1 1
+0.08
+csnfail/csnfail4 one pi 1 1
+0.22
+csnfail/csnfail5 one pi 1 1
+0.99
+sensors/sensors3 one pi 1 1
+19.57
+
+
+VI without --exact
+virus/virus2 one vi 0 1
+0.04
+rm: cannot remove 'certificates': No such file or directory
+virus/virus3 one vi 0 1
+0.41
+rm: cannot remove 'certificates': No such file or directory
+phil/phil3 one vi 0 1
+0.04
+rm: cannot remove 'certificates': No such file or directory
+csnfail/csnfail3 one vi 0 1
+0.03
+rm: cannot remove 'certificates': No such file or directory
+csnfail/csnfail4 one vi 0 1
+0.04
+rm: cannot remove 'certificates': No such file or directory
+csnfail/csnfail5 one vi 0 1
+0.07
+rm: cannot remove 'certificates': No such file or directory
+sensors/sensors3 one vi 0 1
+0.54
+rm: cannot remove 'certificates': No such file or directory
+sensors/sensors4 one vi 0 1
+5.17
+rm: cannot remove 'certificates': No such file or directory

@@ -1,0 +1,3 @@
+~/git/storm-master/build/bin/storm	--prism models/virus/virus2.prism	--prop models/virus/virus2.props one	--exact		--lra:nondetmethod pi
+
+python3 check-cert.py certificates 1e-5
